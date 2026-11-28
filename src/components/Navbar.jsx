@@ -5,7 +5,7 @@ export default function Navbar() {
     const defaultNavStyle = "flex flex-col items-center gap-1 font-semibold"
 
     return (
-        <nav className="w-full h-fit flex justify-center gap-16 align-center py-2 px-2 border-t-2 border-zinc-900 fixed bottom-0 left-0 right-0">
+        <nav className="flex justify-center gap-16 align-center pt-2 pb-8 px-2 border-t-2 border-stone-100 fixed bottom-0 left-0 right-0">
             <Link to="/checklist" className={defaultNavStyle}>
                 <ListChecks />
                 <p>Checklist</p>
@@ -16,7 +16,7 @@ export default function Navbar() {
             </Link>
             <Link to="/roulette" className={defaultNavStyle}>
                 <Astroid />
-                <p>Roulette</p>
+                <p>Watchlist</p>
             </Link>
         </nav>
     )

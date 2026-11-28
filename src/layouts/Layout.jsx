@@ -4,7 +4,7 @@ import Header from '../components/Header';
 
 export default function Layout() {
     return(
-        <div>
+        <div className="min-h-screen w-full bg-zinc-900 text-stone-100">
             <Header />
             <main>
                 <Outlet />
