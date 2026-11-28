@@ -1,12 +1,14 @@
-
+import fullLogo from '../assets/reelWinners_fullLogo.png'
 
 export default function Header() {
 
     return (
-        <h2>Header component</h2>
+        <div className="w-full">
+            <img src={fullLogo} width={170} className="mx-auto" />
+        </div>
     )
 }
 
-// Background Color: bg-neutral-900 || bg-zinc-900
+// Background Color: bg-zinc-900
 //Gold (R & W) Text Color: text-amber-500 || text-amber-400
-//White Text Color: text-neutral-100 || text-stone-100
+//White Text Color: text-stone-100
