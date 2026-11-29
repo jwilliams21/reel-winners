@@ -23,6 +23,8 @@ export function useOscarMovies() {
                 return movieIdArr;
             }).flat()
 
+            console.log("Movie Ids: ", movieIds)
+
             const setMovieIds = new Set(movieIds);
             const uniqueMovieIds = Array.from(setMovieIds);
 
@@ -31,12 +33,12 @@ export function useOscarMovies() {
                 return;
             }
 
-
             const moviePromises = uniqueMovieIds.map((id) => getMovieDetails(id));
-            const movieResults = await Promise.all(moviePromises);
+            const settledMovieResults = await Promise.allSettled(moviePromises);
+            const fulfilledMovieResults = settledMovieResults.filter((movie) => movie.status === "fulfilled" && movie.value != null)
 
-            if (isMounted && movieResults) {
-                setMovies(movieResults);
+            if (isMounted && fulfilledMovieResults) {
+                setMovies(fulfilledMovieResults);
             }
         }
 

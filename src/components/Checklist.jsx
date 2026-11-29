@@ -1,32 +1,36 @@
-import { useEffect, useState } from "react";
-import { oscarWinners } from "../data/oscarWinners";
 import PosterImage from "./PosterImage";
-import { getMovieDetails } from "../services/tmdb";
 import { useOscarMovies } from "../hooks/useOscarMovies";
 
 export default function Checklist() {
-
-    useOscarMovies()
+    const movies = useOscarMovies();  
     
+    console.log("Movie data: ", movies)
 
     return (
         <div>
             <h2>Oscar Checklist</h2>
-            {/* <div>
+            <div>
                 <ul>
-                {oscarWinners.map((movie) => {
+                {movies ? movies.map((movie) => {
                 return (
                     <li 
-                        key={movie.id}
+                        key={movie.value.id}
                     ><input 
                         type="checkbox"
                     />
-                        <PosterImage />
-                        {movie.title}
+                        <PosterImage 
+                        movie={movie.value}
+                        className="w-10"
+                        />
+                        {movie.value.title}
+                        {movie.value.genres[0].name}
                     </li>
-                )})}
+                )})
+                :
+                <li>No movie data yet...</li>   
+                }
                 </ul>
-            </div> */}
+            </div>
         </div>
     )
 }
