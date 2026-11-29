@@ -1,84 +1,244 @@
 
 
 export const oscarWinners = [
-    {
-        id: 1,
-        title: "The Godfather",
-        year: 1972,
-        director: "Francis Ford Coppola",
-        topCast: ["Marlon Brando", "Al Pacino", "James Caan"],
-        awardsWon: ["Best Picture", "Best Actor", "Best Adapted Screenplay"]
-    },
-    {
-        id: 2,
-        title: "Casablanca",
-        year: 1942,
-        director: "Michael Curtiz",
-        topCast: ["Humphrey Bogart", "Ingrid Bergman", "Paul Henreid"],
-        awardsWon: ["Best Picture", "Best Director", "Best Screenplay"]
-    },
-    {
-        id: 3,
-        title: "Schindler's List",
-        year: 1993,
-        director: "Steven Spielberg",
-        topCast: ["Liam Neeson", "Ben Kingsley", "Ralph Fiennes"],
-        awardsWon: ["Best Picture", "Best Director", "Best Original Score"]
-    },
-    {
-        id: 4,
-        title: "Pulp Fiction",
-        year: 1994,
-        director: "Quentin Tarantino",
-        topCast: ["John Travolta", "Uma Thurman", "Samuel L. Jackson"],
-        awardsWon: ["Best Original Screenplay", "Palme d'Or"]
-    },
-    {
-        id: 5,
-        title: "The Shawshank Redemption",
-        year: 1994,
-        director: "Frank Darabont",
-        topCast: ["Tim Robbins", "Morgan Freeman", "Bob Gunton"],
-        awardsWon: ["7 Academy Award Nominations"]
-    },
-    {
-        id: 6,
-        title: "Forrest Gump",
-        year: 1994,
-        director: "Robert Zemeckis",
-        topCast: ["Tom Hanks", "Robin Wright", "Gary Sinise"],
-        awardsWon: ["Best Picture", "Best Actor", "Best Director", "Best Adapted Screenplay"]
-    },
-    {
-        id: 7,
-        title: "The Dark Knight",
-        year: 2008,
-        director: "Christopher Nolan",
-        topCast: ["Christian Bale", "Heath Ledger", "Aaron Eckhart"],
-        awardsWon: ["Best Supporting Actor", "Best Sound Editing"]
-    },
-    {
-        id: 8,
-        title: "Inception",
-        year: 2010,
-        director: "Christopher Nolan",
-        topCast: ["Leonardo DiCaprio", "Joseph Gordon-Levitt", "Elliot Page"],
-        awardsWon: ["Best Cinematography", "Best Visual Effects", "Best Sound Editing", "Best Sound Mixing"]
-    },
-    {
-        id: 9,
-        title: "Parasite",
-        year: 2019,
-        director: "Bong Joon Ho",
-        topCast: ["Song Kang-ho", "Lee Sun-kyun", "Cho Yeo-jeong"],
-        awardsWon: ["Best Picture", "Best Director", "Best Original Screenplay", "Best International Feature Film"]
-    },
-    {
-        id: 10,
-        title: "Everything Everywhere All at Once",
-        year: 2022,
-        director: "Daniel Kwan, Daniel Scheinert",
-        topCast: ["Michelle Yeoh", "Ke Huy Quan", "Jamie Lee Curtis"],
-        awardsWon: ["Best Picture", "Best Actress", "Best Supporting Actor", "Best Supporting Actress", "Best Director", "Best Original Screenplay", "Best Film Editing"]
+  {
+    "year": 2026,
+    "categories": {
+      "best_picture": {
+        "title": "One Battle After Another",
+        "tmdb_id": null
+      },
+      "best_director": {
+        "name": "Paul Thomas Anderson",
+        "movie_title": "One Battle After Another",
+        "tmdb_id": null
+      },
+      "best_actor": {
+        "name": "Michael B. Jordan",
+        "movie_title": "Sinners",
+        "tmdb_id": null
+      },
+      "best_actress": {
+        "name": "Jessie Buckley",
+        "movie_title": "Hamnet",
+        "tmdb_id": null
+      }
     }
+  },
+  {
+    "year": 2025,
+    "categories": {
+      "best_picture": {
+        "title": "Anora",
+        "tmdb_id": 1064213
+      },
+      "best_director": {
+        "name": "Sean Baker",
+        "movie_title": "Anora",
+        "tmdb_id": 1064213
+      },
+      "best_actor": {
+        "name": "Adrien Brody",
+        "movie_title": "The Brutalist",
+        "tmdb_id": 708304
+      },
+      "best_actress": {
+        "name": "Mikey Madison",
+        "movie_title": "Anora",
+        "tmdb_id": 1064213
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "categories": {
+      "best_picture": {
+        "title": "Oppenheimer",
+        "tmdb_id": 872585
+      },
+      "best_director": {
+        "name": "Christopher Nolan",
+        "movie_title": "Oppenheimer",
+        "tmdb_id": 872585
+      },
+      "best_actor": {
+        "name": "Cillian Murphy",
+        "movie_title": "Oppenheimer",
+        "tmdb_id": 872585
+      },
+      "best_actress": {
+        "name": "Emma Stone",
+        "movie_title": "Poor Things",
+        "tmdb_id": 792307
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "categories": {
+      "best_picture": {
+        "title": "Everything Everywhere All at Once",
+        "tmdb_id": 545611
+      },
+      "best_director": {
+        "name": "Daniel Kwan & Daniel Scheinert",
+        "movie_title": "Everything Everywhere All at Once",
+        "tmdb_id": 545611
+      },
+      "best_actor": {
+        "name": "Brendan Fraser",
+        "movie_title": "The Whale",
+        "tmdb_id": 785084
+      },
+      "best_actress": {
+        "name": "Michelle Yeoh",
+        "movie_title": "Everything Everywhere All at Once",
+        "tmdb_id": 545611
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "categories": {
+      "best_picture": {
+        "title": "CODA",
+        "tmdb_id": 626735
+      },
+      "best_director": {
+        "name": "Jane Campion",
+        "movie_title": "The Power of the Dog",
+        "tmdb_id": 600583
+      },
+      "best_actor": {
+        "name": "Will Smith",
+        "movie_title": "King Richard",
+        "tmdb_id": 614911
+      },
+      "best_actress": {
+        "name": "Jessica Chastain",
+        "movie_title": "The Eyes of Tammy Faye",
+        "tmdb_id": 597208
+      }
+    }
+  },
+  {
+    "year": 2021,
+    "categories": {
+      "best_picture": {
+        "title": "Nomadland",
+        "tmdb_id": 581734
+      },
+      "best_director": {
+        "name": "Chloé Zhao",
+        "movie_title": "Nomadland",
+        "tmdb_id": 581734
+      },
+      "best_actor": {
+        "name": "Anthony Hopkins",
+        "movie_title": "The Father",
+        "tmdb_id": 600354
+      },
+      "best_actress": {
+        "name": "Frances McDormand",
+        "movie_title": "Nomadland",
+        "tmdb_id": 581734
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "categories": {
+      "best_picture": {
+        "title": "Parasite",
+        "tmdb_id": 496243
+      },
+      "best_director": {
+        "name": "Bong Joon-ho",
+        "movie_title": "Parasite",
+        "tmdb_id": 496243
+      },
+      "best_actor": {
+        "name": "Joaquin Phoenix",
+        "movie_title": "Joker",
+        "tmdb_id": 475557
+      },
+      "best_actress": {
+        "name": "Renée Zellweger",
+        "movie_title": "Judy",
+        "tmdb_id": 483980
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "categories": {
+      "best_picture": {
+        "title": "Green Book",
+        "tmdb_id": 490132
+      },
+      "best_director": {
+        "name": "Alfonso Cuarón",
+        "movie_title": "Roma",
+        "tmdb_id": 426426
+      },
+      "best_actor": {
+        "name": "Rami Malek",
+        "movie_title": "Bohemian Rhapsody",
+        "tmdb_id": 424694
+      },
+      "best_actress": {
+        "name": "Olivia Colman",
+        "movie_title": "The Favourite",
+        "tmdb_id": 341689
+      }
+    }
+  },
+  {
+    "year": 2018,
+    "categories": {
+      "best_picture": {
+        "title": "The Shape of Water",
+        "tmdb_id": 399055
+      },
+      "best_director": {
+        "name": "Guillermo del Toro",
+        "movie_title": "The Shape of Water",
+        "tmdb_id": 399055
+      },
+      "best_actor": {
+        "name": "Gary Oldman",
+        "movie_title": "Darkest Hour",
+        "tmdb_id": 399404
+      },
+      "best_actress": {
+        "name": "Frances McDormand",
+        "movie_title": "Three Billboards Outside Ebbing, Missouri",
+        "tmdb_id": 359940
+      }
+    }
+  },
+  {
+    "year": 2017,
+    "categories": {
+      "best_picture": {
+        "title": "Moonlight",
+        "tmdb_id": 376867
+      },
+      "best_director": {
+        "name": "Damien Chazelle",
+        "movie_title": "La La Land",
+        "tmdb_id": 313369
+      },
+      "best_actor": {
+        "name": "Casey Affleck",
+        "movie_title": "Manchester by the Sea",
+        "tmdb_id": 334541
+      },
+      "best_actress": {
+        "name": "Emma Stone",
+        "movie_title": "La La Land",
+        "tmdb_id": 313369
+      }
+    }
+  }
 ]

@@ -1,6 +1,10 @@
+import { useEffect } from "react";
 import { oscarWinners } from "../data/oscarWinners";
+import PosterImage from "./PosterImage";
 
 export default function Checklist() {
+
+    useEffect(() => {}, [])
 
     return (
         <div>
@@ -14,6 +18,7 @@ export default function Checklist() {
                     ><input 
                         type="checkbox"
                     />
+                        <PosterImage />
                         {movie.title}
                     </li>
                 )})}
