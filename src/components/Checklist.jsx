@@ -1,9 +1,24 @@
-
+import { oscarWinners } from "../data/oscarWinners";
 
 export default function Checklist() {
 
     return (
-        <h2>Checklist Component</h2>
+        <div>
+            <h2>Oscar Checklist</h2>
+            <div>
+                <ul>
+                {oscarWinners.map((movie) => {
+                return (
+                    <li>
+                        <input 
+                            type="checkbox"
+                        />
+                        {movie.title}
+                    </li>
+                )})}
+                </ul>
+            </div>
+        </div>
     )
 }
 
