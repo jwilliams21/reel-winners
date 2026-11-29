@@ -9,10 +9,11 @@ export default function Checklist() {
                 <ul>
                 {oscarWinners.map((movie) => {
                 return (
-                    <li>
-                        <input 
-                            type="checkbox"
-                        />
+                    <li 
+                        key={movie.id}
+                    ><input 
+                        type="checkbox"
+                    />
                         {movie.title}
                     </li>
                 )})}
