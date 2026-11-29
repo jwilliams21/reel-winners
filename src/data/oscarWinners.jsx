@@ -6,22 +6,22 @@ export const oscarWinners = [
     "categories": {
       "best_picture": {
         "title": "One Battle After Another",
-        "tmdb_id": null
+        "tmdb_id": 1054867
       },
       "best_director": {
         "name": "Paul Thomas Anderson",
         "movie_title": "One Battle After Another",
-        "tmdb_id": null
+        "tmdb_id": 1054867
       },
       "best_actor": {
         "name": "Michael B. Jordan",
         "movie_title": "Sinners",
-        "tmdb_id": null
+        "tmdb_id": 1233413
       },
       "best_actress": {
         "name": "Jessie Buckley",
         "movie_title": "Hamnet",
-        "tmdb_id": null
+        "tmdb_id": 858024
       }
     }
   },
