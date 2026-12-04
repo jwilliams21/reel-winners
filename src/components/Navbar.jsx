@@ -10,7 +10,7 @@ export default function Navbar() {
     ]
 
     return (
-        <nav className="flex justify-center gap-16 align-center pt-3 pb-8 px-2 border-t-2 border-stone-300/25 text-stone-300 text-sm fixed bottom-0 left-0 right-0">
+        <nav className="flex justify-center gap-16 align-center py-3 px-2 border-t-2 border-stone-300/25 text-stone-300 text-sm fixed bottom-0 left-0 right-0">
             {navItems.map((item) => {
             return (
                 <NavLink
