@@ -10,7 +10,7 @@ export default function Navbar() {
     ]
 
     return (
-        <nav className="flex justify-center gap-16 align-center py-3 px-2 border-t-2 border-stone-300/25 text-stone-300 text-sm fixed bottom-0 left-0 right-0">
+        <nav className="flex justify-center gap-16 align-center py-3 px-2 bg-stone-900 border-t-2 border-stone-300/25 text-stone-300 text-sm fixed bottom-0 left-0 right-0 z-50">
             {navItems.map((item) => {
             return (
                 <NavLink
@@ -30,20 +30,3 @@ export default function Navbar() {
         </nav>
     )
 }
-
-            // <NavLink to="/checklist" className={defaultNavStyle}>
-            //     <ListChecks />
-            //     <p>Checklist</p>
-            // </NavLink>
-            // <NavLink to="/discover" className={defaultNavStyle}>
-            //     <Compass />
-            //     <p>Discover</p>
-            // </NavLink>
-            // <NavLink to="/watchlist" className={defaultNavStyle}>
-            //     <Astroid />
-            //     <p>Watchlist</p>
-            // </NavLink>
-
-// Background Color: bg-neutral-900 || bg-zinc-900
-//Gold (R & W) Text Color: text-amber-500 || text-amber-400
-//White Text Color: text-neutral-100 || text-stone-100
