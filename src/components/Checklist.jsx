@@ -6,7 +6,7 @@ import { Circle } from "lucide-react";
 
 export default function Checklist() {
     const [watchedIds, setWatchedIds] = useState([]);
-    const movies = useOscarMovies();  
+    const {movies, oscarWinners} = useOscarMovies();  
 
     function toggleWatched(id) {
         setWatchedIds((prevIds) => {
@@ -20,11 +20,12 @@ export default function Checklist() {
     const watchedCount = watchedIds.length > 0 ? watchedIds.length : 0;
     const progressPercentage = totalMovies > 0 ? Math.round((watchedCount / totalMovies) * 100) :  0;
     
-    console.log("Movie data: ", movies)
+    console.log("Movie data: ", movies, oscarWinners)
 
     return (
         <div className="px-2">
-            <h2>Oscar Checklist</h2>
+            <h1>Oscar Checklist</h1>
+            <h2>{oscarWinners[0].year}</h2>
             <div className="pt-4 pb-22">
                 <ul>
                     {movies ? movies.map((movie) => {

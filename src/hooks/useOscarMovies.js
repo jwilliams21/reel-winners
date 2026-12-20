@@ -23,8 +23,6 @@ export function useOscarMovies() {
                 return movieIdArr;
             }).flat()
 
-            console.log("Movie Ids: ", movieIds)
-
             const setMovieIds = new Set(movieIds);
             const uniqueMovieIds = Array.from(setMovieIds);
 
@@ -49,41 +47,5 @@ export function useOscarMovies() {
         }
     }, [])
 
-    return movies;
-}
-
-// const [sampleMovie, setSampleMovie] = useState(null);
-
-// useEffect(() => {
-//     let isMounted = true;
-
-//     async function inspectPayload() {
-//         const firstEntry = oscarWinners[2];
-//         const movieId = firstEntry?.categories?.best_picture?.tmdb_id;
-
-//         if (!movieId) {
-//             console.warn("No tmdb_id found for this entry yet - try index 1 or another category");
-//             return;
-//         }
-
-//         const details = await getMovieDetails(movieId);
-
-//         if (isMounted && details) {
-//             setSampleMovie(details)
-//         }
-//     }
-
-//     inspectPayload()
-
-//     return () => {
-//         isMounted = false
-//     }
-// }, [])
-
-// if (!sampleMovie) {
-//     return (
-//         <p>
-//             Checking console for TMDB payload...
-//         </p>
-//     )
-// }
+    return {movies, oscarWinners};
+};
