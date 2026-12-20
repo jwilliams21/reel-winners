@@ -5,7 +5,7 @@ export const oscarWinners = [
     "year": 2026,
     "categories": {
       "best_picture": {
-        "title": "One Battle After Another",
+        "movie_title": "One Battle After Another",
         "tmdb_id": 1054867
       },
       "best_director": {
@@ -29,7 +29,7 @@ export const oscarWinners = [
     "year": 2025,
     "categories": {
       "best_picture": {
-        "title": "Anora",
+        "movie_title": "Anora",
         "tmdb_id": 1064213
       },
       "best_director": {
@@ -53,7 +53,7 @@ export const oscarWinners = [
     "year": 2024,
     "categories": {
       "best_picture": {
-        "title": "Oppenheimer",
+        "movie_title": "Oppenheimer",
         "tmdb_id": 872585
       },
       "best_director": {
@@ -77,7 +77,7 @@ export const oscarWinners = [
     "year": 2023,
     "categories": {
       "best_picture": {
-        "title": "Everything Everywhere All at Once",
+        "movie_title": "Everything Everywhere All at Once",
         "tmdb_id": 545611
       },
       "best_director": {
@@ -101,7 +101,7 @@ export const oscarWinners = [
     "year": 2022,
     "categories": {
       "best_picture": {
-        "title": "CODA",
+        "movie_title": "CODA",
         "tmdb_id": 626735
       },
       "best_director": {
@@ -125,7 +125,7 @@ export const oscarWinners = [
     "year": 2021,
     "categories": {
       "best_picture": {
-        "title": "Nomadland",
+        "movie_title": "Nomadland",
         "tmdb_id": 581734
       },
       "best_director": {
@@ -149,7 +149,7 @@ export const oscarWinners = [
     "year": 2020,
     "categories": {
       "best_picture": {
-        "title": "Parasite",
+        "movie_title": "Parasite",
         "tmdb_id": 496243
       },
       "best_director": {
@@ -173,7 +173,7 @@ export const oscarWinners = [
     "year": 2019,
     "categories": {
       "best_picture": {
-        "title": "Green Book",
+        "movie_title": "Green Book",
         "tmdb_id": 490132
       },
       "best_director": {
@@ -197,7 +197,7 @@ export const oscarWinners = [
     "year": 2018,
     "categories": {
       "best_picture": {
-        "title": "The Shape of Water",
+        "movie_title": "The Shape of Water",
         "tmdb_id": 399055
       },
       "best_director": {
@@ -221,7 +221,7 @@ export const oscarWinners = [
     "year": 2017,
     "categories": {
       "best_picture": {
-        "title": "Moonlight",
+        "movie_title": "Moonlight",
         "tmdb_id": 376867
       },
       "best_director": {
